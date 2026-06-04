@@ -23,7 +23,7 @@ Este proyecto implementa defensa en profundidad mediante:
 
 1. Clonar el repositorio:
 ```bash
-git clone https://github.com/TU_USUARIO/qoritickets-api.git
+git clone https://github.com/6Edgar9/qoritickets-api.git
 cd qoritickets-api
 
 ```
